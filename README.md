@@ -25,6 +25,3 @@ This repository documents my learning journey and practical activities related t
 ## Repository Structure
 - `Week-1/` – Baseline assessments and Python practice.
 
-
-## Learning Approach
-All programs, assessments, screenshots and reports are maintained as records of my own practice and progress.
