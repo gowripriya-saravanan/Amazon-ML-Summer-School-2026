@@ -16,8 +16,5 @@ This folder contains my Week 1 learning activities and practical work.
 - Jupyter Notebook
 - GitHub
 
-## Learning Outcomes
-To be updated based on my completed activities.
-
 ## Evidence
 Screenshots and practical work are maintained in this folder.
